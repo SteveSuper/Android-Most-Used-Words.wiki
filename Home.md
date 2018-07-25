@@ -1,5 +1,4 @@
-# Android Most Used Words Top 5000 
-### Android尿频5000词
+# 《Android尿频5000词》
 
 #### ```0001``` android ['ændrɔɪd]
 n. 科幻小说或电影中的机器人偶，仿真机器人，现在主要指安卓系统，或者安卓手机。
